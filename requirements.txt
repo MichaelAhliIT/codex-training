@@ -1,0 +1,4 @@
+httpx
+langchain
+langchain-openai
+mcp
